@@ -16,6 +16,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://madhuka-portfolio-deployment.vercel.app"),
   title: "Madhuka Bandara | Software Engineering Undergraduate",
+  verification: {
+  google: "oP0IcfpP5jt-9WMOkM7Sn9tXrcJiBMIwSeWC0i3XjLU",
+},
   description:
     "Explore the portfolio of Madhuka Bandara, a Software Engineering Undergraduate interested in software development, web technologies, and innovative solutions.",
   keywords: [
