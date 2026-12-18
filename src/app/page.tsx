@@ -100,7 +100,7 @@ export default function Home() {
     <div className="animate-fade-up mb-7 flex items-center gap-3">
       <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-green-400" />
       <p className="text-sm tracking-wide text-slate-400">
-        Welcome  my portfolio
+        Welcome to my portfolio
       </p>
     </div>
 
